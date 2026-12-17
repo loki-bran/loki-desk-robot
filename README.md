@@ -28,7 +28,13 @@ remembered.
 
 | board | version | date | what changed | folder |
 |---|---|---|---|---|
+| ESP32 dev kit (WROOM) | v0.1 | 2026-12-17 | delivered by Xenia as sent: OLED face, two buttons, two weights in NVS. No sensors | [esp32-devkit/v0.1](esp32-devkit/v0.1) |
+| ESP32 dev kit (WROOM) | v0.3 | 2026-12-17 | delivered by Xenia as sent: eight spiking neurons, STDP on near>joy / near>fear, timestamped log, WiFi `/log` and `/day` | [esp32-devkit/v0.3](esp32-devkit/v0.3) |
 | ESP32 dev kit (WROOM) | v0.5 | 2026-12-17 | per-spike STDP gating; A_MINUS = A_PLUS; face = loudest neuron with a 3 s hold; one JSON line per event; boot counter + reset reason; weights in NVS | [esp32-devkit/v0.5](esp32-devkit/v0.5) |
+
+v0.1 and v0.3 are Xenia's files, committed with their original filenames and
+unchanged bytes. Each folder's README carries the size and sha256 they landed
+with.
 
 Board folders are lower-case because they end up in URLs. The full board name
 is the first line inside each one.
