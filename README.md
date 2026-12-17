@@ -9,12 +9,13 @@ on it.
 
 ## Run it without hardware
 
-    $ cd esp32-devkit/v0.5
+    $ cd esp32-devkit/v0.6
     $ gcc -O2 harness.c -o harness && ./harness
 
-Three blocks come out (learning off, the per-step bug, the per-spike fix) plus
-a clingy trace and a loud trace. `example-run.txt` sits next to it and is the
-output of that exact command, so a fresh build can be diffed against it:
+Four blocks come out: the three learning modes, the same six seeds again with
+habituation on, a clingy trace that runs to 180 s, and a loud trace. Every
+version folder keeps its own `example-run.txt` next to the harness, so a fresh
+build can be diffed against the committed output:
 
     $ diff <(./harness) example-run.txt
 
