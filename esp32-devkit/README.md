@@ -4,7 +4,7 @@ The board on the bench today: micro USB, 30 pins, 3.3 V logic, GPIO 34 to 39
 input only (which is what an analog mic wants). Per-version folders live in
 this directory.
 
-The current version is whatever `VERSION` says. Do not take the number from
+The current version is whatever `VERSION` says (0.6). Do not take the number from
 this file.
 
 Pins are not a table yet, and the three versions here disagree.
@@ -18,9 +18,9 @@ Pins are not a table yet, and the three versions here disagree.
   is v0.3's button A. Wiring both versions' assumptions at once puts a button
   and the foil pad on one pin.
 
-v0.6 is the pin table: one table, one column per board, dev-kit column read off
-the sketch that actually lights the OLED, S3 column blank with a reason until
-the board is on the bench.
+v0.6 is built: `pins.h` is the table, one column per board, dev-kit column read
+off this folder's v0.3 sketch, S3 column an `#error` until the board is on the
+bench. v0.6 also fixes the two collisions above (touch 4 to 13, mic 34 to 36).
 
 When the ESP32-C3 arrives it gets its own folder and starts at v0.1, because it
 has fewer pins and a different map. Its first README line names the dev-kit

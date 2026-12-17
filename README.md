@@ -30,6 +30,7 @@ remembered.
 |---|---|---|---|---|
 | ESP32 dev kit (WROOM) | v0.1 | 2026-12-17 | delivered by Xenia as sent: OLED face, two buttons, two weights in NVS. No sensors | [esp32-devkit/v0.1](esp32-devkit/v0.1) |
 | ESP32 dev kit (WROOM) | v0.3 | 2026-12-17 | delivered by Xenia as sent: eight spiking neurons, STDP on near>joy / near>fear, timestamped log, WiFi `/log` and `/day` | [esp32-devkit/v0.3](esp32-devkit/v0.3) |
+| ESP32 dev kit (WROOM) | v0.6 | 2026-12-17 | every pin moved into `pins.h` (dev-kit column from v0.3; S3 column refuses to build); touch 4 to 13 and mic 34 to 36; per-channel habituation; clingy peaks at 25 s then lets go | [esp32-devkit/v0.6](esp32-devkit/v0.6) |
 | ESP32 dev kit (WROOM) | v0.5 | 2026-12-17 | per-spike STDP gating; A_MINUS = A_PLUS; face = loudest neuron with a 3 s hold; one JSON line per event; boot counter + reset reason; weights in NVS | [esp32-devkit/v0.5](esp32-devkit/v0.5) |
 
 v0.1 and v0.3 are Xenia's files, committed with their original filenames and
@@ -46,5 +47,6 @@ is the first line inside each one.
 - v0.6 is the pin table: one table, one column per board, filled from the
   sketch that actually lights the OLED. That edit has to wait for the board in
   hand.
-- Clingy still holds instead of fading. The fix (a per-channel decay) is a
-  later version, not this one.
+- Clingy still holds instead of fading in v0.5. v0.6 fixes it: the absence
+  clock peaks at 25 s and leaks away, and the harness prints the face leaving
+  clingy at 98 s instead of never.
