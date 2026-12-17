@@ -1,0 +1,49 @@
+pet only, 8 Hz, 10 s, six seeds
+
+== learning off ==
+seed  1  mode 0  happy   5/5    face 0  switches  1  per-neuron H28 C0 L0 X0 S0 F0
+seed  7  mode 0  happy   6/6    face 0  switches  1  per-neuron H31 C0 L0 X0 S0 F0
+seed 13  mode 0  happy   7/7    face 0  switches  1  per-neuron H38 C0 L0 X0 S0 F0
+seed 42  mode 0  happy   9/9    face 0  switches  1  per-neuron H41 C0 L0 X0 S0 F0
+seed 99  mode 0  happy   8/8    face 0  switches  1  per-neuron H39 C0 L0 X0 S0 F0
+seed 1234  mode 0  happy   7/7    face 0  switches  1  per-neuron H34 C0 L0 X0 S0 F0
+
+== per-step depression (bug) ==
+seed  1  mode 1  happy   0/0    face 0  switches  1  per-neuron H11 C0 L1 X0 S0 F0
+seed  7  mode 1  happy   0/1    face 0  switches  1  per-neuron H13 C0 L2 X0 S0 F0
+seed 13  mode 1  happy   0/1    face 0  switches  1  per-neuron H15 C0 L1 X0 S0 F0
+seed 42  mode 1  happy   1/1    face 0  switches  1  per-neuron H15 C0 L0 X0 S0 F0
+seed 99  mode 1  happy   2/3    face 0  switches  1  per-neuron H14 C0 L1 X0 S0 F0
+seed 1234  mode 1  happy   2/2    face 0  switches  1  per-neuron H14 C0 L0 X0 S0 F0
+
+== per-spike gating (fix) ==
+seed  1  mode 2  happy  14/14   face 0  switches  1  per-neuron H59 C0 L0 X0 S0 F0
+seed  7  mode 2  happy  16/16   face 0  switches  1  per-neuron H67 C0 L0 X0 S0 F0
+seed 13  mode 2  happy  16/16   face 0  switches  1  per-neuron H70 C0 L0 X0 S0 F0
+seed 42  mode 2  happy  17/17   face 0  switches  1  per-neuron H68 C0 L0 X0 S0 F0
+seed 99  mode 2  happy  17/17   face 0  switches  1  per-neuron H65 C0 L0 X0 S0 F0
+seed 1234  mode 2  happy  17/17   face 0  switches  1  per-neuron H65 C0 L0 X0 S0 F0
+
+== clingy: 3 s of hand, then 60 s empty ==
+  t= 5s quiet= 2s face=0  act H0.16 C0.00 L0.00 X0.00 S0.00
+  t=10s quiet= 7s face=2  act H0.00 C0.00 L5.35 X0.00 S0.00
+  t=15s quiet=12s face=2  act H0.00 C0.00 L9.53 X0.00 S0.00
+  t=20s quiet=17s face=2  act H0.00 C0.00 L11.11 X0.00 S0.00
+  t=25s quiet=22s face=2  act H0.00 C0.00 L16.92 X0.00 S0.00
+  t=30s quiet=27s face=2  act H0.00 C0.00 L16.92 X0.00 S0.00
+  t=35s quiet=32s face=2  act H0.00 C0.00 L16.92 X0.00 S0.00
+  t=40s quiet=37s face=2  act H0.00 C0.00 L16.92 X0.00 S0.00
+  t=45s quiet=42s face=2  act H0.00 C0.00 L16.92 X0.00 S0.00
+  t=50s quiet=47s face=2  act H0.00 C0.00 L16.92 X0.00 S0.00
+  t=55s quiet=52s face=2  act H0.00 C0.00 L16.92 X0.00 S0.00
+  t=60s quiet=57s face=2  act H0.00 C0.00 L16.92 X0.00 S0.00
+
+== loud: three spikes, no petting ==
+  t= 1.0s face=4  act H0.00 X0.00 F0.00 S0.00  wX 0.40  wF 0.45
+  t= 2.0s face=4  act H0.00 X1.45 F1.40 S0.00  wX 0.46  wF 0.53
+  t= 3.0s face=4  act H0.00 X0.32 F0.31 S0.00  wX 0.46  wF 0.53
+  t= 4.0s face=4  act H0.00 X1.47 F2.03 S0.00  wX 0.52  wF 0.63
+  t= 5.0s face=3  act H0.00 X0.32 F0.44 S0.00  wX 0.52  wF 0.63
+  t= 6.0s face=3  act H0.00 X2.03 F2.06 S0.00  wX 0.59  wF 0.74
+  t= 7.0s face=3  act H0.00 X0.44 F0.45 S0.00  wX 0.59  wF 0.74
+  t= 8.0s face=3  act H0.00 X0.10 F0.10 S0.00  wX 0.59  wF 0.74

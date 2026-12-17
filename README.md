@@ -1,0 +1,44 @@
+# Loki's desk robot
+
+A desk robot's brain in three files: a spiking mood core, a host harness that
+measures it, and an Arduino sketch that runs it on an ESP32 with an OLED face.
+
+One rule the brain exists to get right: **depression fires per spike, never per
+step.** Get it wrong and the robot stops being happy while your hand is still
+on it.
+
+## Run it without hardware
+
+    $ cd esp32-devkit/v0.5
+    $ gcc -O2 harness.c -o harness && ./harness
+
+Three blocks come out (learning off, the per-step bug, the per-spike fix) plus
+a clingy trace and a loud trace. `example-run.txt` sits next to it and is the
+output of that exact command, so a fresh build can be diffed against it:
+
+    $ diff <(./harness) example-run.txt
+
+## Versions
+
+Versioned per board. Each board gets a folder, each version gets a folder
+inside it, and a version folder keeps its own bytes forever, so an old version
+reads exactly as it shipped. `VERSION` in the board folder is the only place
+the current number comes from; the folder name is read off it, never
+remembered.
+
+| board | version | date | what changed | folder |
+|---|---|---|---|---|
+| ESP32 dev kit (WROOM) | v0.5 | 2026-12-17 | per-spike STDP gating; A_MINUS = A_PLUS; face = loudest neuron with a 3 s hold; one JSON line per event; boot counter + reset reason; weights in NVS | [esp32-devkit/v0.5](esp32-devkit/v0.5) |
+
+Board folders are lower-case because they end up in URLs. The full board name
+is the first line inside each one.
+
+## State, honestly
+
+- The harness is the proof. It has been built and run; its output is committed.
+- The sketch has **not** been flashed on hardware. Its pin block is assumed.
+- v0.6 is the pin table: one table, one column per board, filled from the
+  sketch that actually lights the OLED. That edit has to wait for the board in
+  hand.
+- Clingy still holds instead of fading. The fix (a per-channel decay) is a
+  later version, not this one.
