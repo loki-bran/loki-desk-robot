@@ -13,6 +13,20 @@ Three words, kept apart on purpose:
 - **Trial** — a run of the *finished* end product, documented as a trial. We
   are not there yet; this folder is the road to it, not the trial.
 
+## Shape of one test
+
+Xenia's rule, 2026-12-21: "You add photo and explain what happened and what
+was done to fix the problem." So every test has the same parts, in this order:
+
+1. **The lesson** — one line at the top for whoever reads it next.
+2. **The code** — the exact file that ran, with its hash.
+3. **The photo of the failure**, captioned with what broke and how it was
+   fixed, in the words of whoever hit it.
+4. **The photo of it working**, captioned with what it should look like and
+   the first two things to try when it does not.
+
+A photo on its own is a picture. The caption is what makes it a lesson.
+
 | test | date | what we tried | what it taught | result |
 |---|---|---|---|---|
 | [1 — the screen lit](test-1-the-screen-lit/) | 2026-12-20/21 | first upload of the bench check on Xenia's WROOM | install the libraries named in the sketch's comment block before the first upload; the four wire rows are real | screen up at 0x3C, DHT reading 29.2 C / 56 %; both photos in |
