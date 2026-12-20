@@ -1,4 +1,4 @@
-# Trial 1 — the screen lit
+# Test 1 — the screen lit
 
 **What happened.** The first upload failed to build, then failed to light, not
 because the code was wrong but because the three libraries it needs were not
@@ -18,7 +18,7 @@ Libraries: Adafruit SSD1306, Adafruit GFX, DHT sensor library (Adafruit
 Install those three from Arduino IDE → Tools → Manage Libraries, then upload.
 Skipping that step reproduces photo 1.
 
-## What the trial proved
+## What the test proved
 
 Not the face. Four wires and one sensor:
 
@@ -40,13 +40,13 @@ Two open notes from it, both honest:
 
 `loki_bench_check.ino` here is the exact file that ran, 1,745 bytes, sha256
 `c0888bcf3263b8bc1db55b5d35a1e806e127c5e950d48be30aaf0d9fda89960a`. Same
-bytes as `esp32-devkit/v0.7/as_flashed/`; kept here too so the trial record
-stands on its own. `pins.h` next to it is the pin table the sketch reads.
+bytes as `esp32-devkit/v0.7/as_flashed/`; kept here too so the record stands on
+its own. `pins.h` next to it is the pin table the sketch reads.
 
-## The trial, in photos
+## The photos
 
 `photos/photo-1-error.*` — the failed upload.
 `photos/photo-2-blink.*` — the screen after the libraries were installed.
 
-Photos are the trial's receipts, not decoration: they are the only thing here
+Photos are the test's receipts, not decoration: they are the only thing here
 that a machine cannot be talked into.
