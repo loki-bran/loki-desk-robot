@@ -1,2 +1,4 @@
 harness
 *.o
+__pycache__/
+*.pyc

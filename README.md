@@ -9,7 +9,7 @@ on it.
 
 ## Run it without hardware
 
-    $ cd esp32-devkit/v0.6
+    $ cd esp32-devkit/v0.8
     $ gcc -O2 harness.c -o harness && ./harness
 
 Four blocks come out: the three learning modes, the same six seeds again with
@@ -29,6 +29,7 @@ remembered.
 
 | board | version | date | what changed | folder |
 |---|---|---|---|---|
+| ESP32 dev kit (WROOM) | v0.8 | 2026-12-21 | the face on the measured table: v0.6's face reading v0.7's pins, an address probe so "the panel is up" means something ACKed, boot line prints its own pins, boot count fixed. Kit manual draft with four numbered failure steps. Not flashed yet | [esp32-devkit/v0.8](esp32-devkit/v0.8) |
 | ESP32 dev kit (WROOM) | v0.7 | 2026-12-21 | the pin table, measured on the board: panel answers at 0x3C on SDA 21 / SCL 22, DHT on GPIO16 reads 29.2 C / 56 %. Board check only; the face stays in v0.6 | [esp32-devkit/v0.7](esp32-devkit/v0.7) |
 | ESP32 dev kit (WROOM) | v0.6 | 2026-12-17 | every pin moved into `pins.h` (dev-kit column from v0.3; S3 column refuses to build); touch 4 to 13 and mic 34 to 36; per-channel habituation; clingy peaks at 25 s then lets go | [esp32-devkit/v0.6](esp32-devkit/v0.6) |
 | ESP32 dev kit (WROOM) | v0.5 | 2026-12-17 | per-spike STDP gating; A_MINUS = A_PLUS; face = loudest neuron with a 3 s hold; one JSON line per event; boot counter + reset reason; weights in NVS | [esp32-devkit/v0.5](esp32-devkit/v0.5) |
@@ -49,8 +50,9 @@ is the first line inside each one.
 - The **pin table has now been on the board**: v0.7's four measured rows were
   read off the panel on 2026-12-21. Touch and mic are still inherited from
   v0.3's sketch and say so in `pins.h`.
-- The full face sketch has still not been flashed. What ran was the board check,
-  which proves the wires the face depends on and nothing about the face.
+- The full face sketch has still not been flashed, including v0.8. What ran was
+  the board check, which proves the wires the face depends on and nothing about
+  the face. v0.8 is compile-proven and pin-proven, not run-proven.
 - Clingy still holds instead of fading in v0.5. v0.6 fixes it: the absence
   clock peaks at 25 s and leaks away, and the harness prints the face leaving
   clingy at 98 s instead of never.

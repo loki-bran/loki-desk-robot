@@ -1,0 +1,67 @@
+scritch only, 8 Hz, 10 s, six seeds, habituation off
+
+== learning off ==
+seed  1  mode 0  hab 0  happy  28/28  last2s  5/5   h[scritch] 0.00  face 0  sw  1  H28 C0 L0 X0 S0 F0
+seed  7  mode 0  hab 0  happy  31/31  last2s  6/6   h[scritch] 0.00  face 0  sw  1  H31 C0 L0 X0 S0 F0
+seed 13  mode 0  hab 0  happy  38/38  last2s  7/7   h[scritch] 0.00  face 0  sw  1  H38 C0 L0 X0 S0 F0
+seed 42  mode 0  hab 0  happy  41/41  last2s  9/9   h[scritch] 0.00  face 0  sw  1  H41 C0 L0 X0 S0 F0
+seed 99  mode 0  hab 0  happy  39/39  last2s  8/8   h[scritch] 0.00  face 0  sw  1  H39 C0 L0 X0 S0 F0
+seed 1234  mode 0  hab 0  happy  34/34  last2s  7/7   h[scritch] 0.00  face 0  sw  1  H34 C0 L0 X0 S0 F0
+
+== per-step depression (bug) ==
+seed  1  mode 1  hab 0  happy  11/12  last2s  0/0   h[scritch] 0.00  face 0  sw  1  H11 C0 L1 X0 S0 F0
+seed  7  mode 1  hab 0  happy  13/15  last2s  0/1   h[scritch] 0.00  face 0  sw  1  H13 C0 L2 X0 S0 F0
+seed 13  mode 1  hab 0  happy  15/16  last2s  0/1   h[scritch] 0.00  face 0  sw  1  H15 C0 L1 X0 S0 F0
+seed 42  mode 1  hab 0  happy  15/15  last2s  1/1   h[scritch] 0.00  face 0  sw  1  H15 C0 L0 X0 S0 F0
+seed 99  mode 1  hab 0  happy  14/15  last2s  2/3   h[scritch] 0.00  face 0  sw  1  H14 C0 L1 X0 S0 F0
+seed 1234  mode 1  hab 0  happy  14/14  last2s  2/2   h[scritch] 0.00  face 0  sw  1  H14 C0 L0 X0 S0 F0
+
+== per-spike gating (fix) ==
+seed  1  mode 2  hab 0  happy  59/59  last2s 14/14  h[scritch] 0.00  face 0  sw  1  H59 C0 L0 X0 S0 F0
+seed  7  mode 2  hab 0  happy  67/67  last2s 16/16  h[scritch] 0.00  face 0  sw  1  H67 C0 L0 X0 S0 F0
+seed 13  mode 2  hab 0  happy  70/70  last2s 16/16  h[scritch] 0.00  face 0  sw  1  H70 C0 L0 X0 S0 F0
+seed 42  mode 2  hab 0  happy  68/68  last2s 17/17  h[scritch] 0.00  face 0  sw  1  H68 C0 L0 X0 S0 F0
+seed 99  mode 2  hab 0  happy  65/65  last2s 17/17  h[scritch] 0.00  face 0  sw  1  H65 C0 L0 X0 S0 F0
+seed 1234  mode 2  hab 0  happy  65/65  last2s 17/17  h[scritch] 0.00  face 0  sw  1  H65 C0 L0 X0 S0 F0
+
+== per-spike gating (fix), habituation on ==
+seed  1  mode 2  hab 1  happy  38/38  last2s  7/7   h[scritch] 0.37  face 0  sw  1  H38 C0 L0 X0 S0 F0
+seed  7  mode 2  hab 1  happy  49/49  last2s 15/15  h[scritch] 0.41  face 0  sw  1  H49 C0 L0 X0 S0 F0
+seed 13  mode 2  hab 1  happy  54/54  last2s 16/16  h[scritch] 0.41  face 0  sw  1  H54 C0 L0 X0 S0 F0
+seed 42  mode 2  hab 1  happy  52/52  last2s 17/17  h[scritch] 0.39  face 0  sw  1  H52 C0 L0 X0 S0 F0
+seed 99  mode 2  hab 1  happy  52/52  last2s 17/17  h[scritch] 0.39  face 0  sw  1  H52 C0 L0 X0 S0 F0
+seed 1234  mode 2  hab 1  happy  48/48  last2s 16/16  h[scritch] 0.40  face 0  sw  1  H48 C0 L0 X0 S0 F0
+
+== clingy: 3 s of hand, then 180 s empty, habituation off ==
+  t= 20s quiet= 17s face=2  act H0.00 C0.00 L11.11 X0.00 S0.00
+  t= 40s quiet= 37s face=2  act H0.00 C0.00 L13.25 X0.00 S0.00
+  t= 60s quiet= 57s face=2  act H0.00 C0.00 L6.73 X0.00 S0.00
+  t= 80s quiet= 77s face=2  act H0.00 C0.00 L3.15 X0.00 S0.00
+  t=100s quiet= 97s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  t=120s quiet=117s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  t=140s quiet=137s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  t=160s quiet=157s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  t=180s quiet=177s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  summary: clingy from 8s to 98s, 1128 clingy spikes, h[near] 0.00, final face 4
+
+== clingy: same, habituation on ==
+  t= 20s quiet= 17s face=2  act H0.00 C0.00 L11.45 X0.00 S0.00
+  t= 40s quiet= 37s face=2  act H0.00 C0.00 L11.70 X0.00 S0.00
+  t= 60s quiet= 57s face=2  act H0.00 C0.00 L6.28 X0.00 S0.00
+  t= 80s quiet= 77s face=2  act H0.00 C0.00 L2.79 X0.00 S0.00
+  t=100s quiet= 97s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  t=120s quiet=117s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  t=140s quiet=137s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  t=160s quiet=157s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  t=180s quiet=177s face=4  act H0.00 C0.00 L0.00 X0.00 S0.00
+  summary: clingy from 8s to 97s, 1079 clingy spikes, h[near] 0.00, final face 4
+
+== loud: three shouts, no scritching, habituation on ==
+  t= 1.0s face=4  act H0.00 X0.00 F0.00 S0.00  wX 0.40  wF 0.45  h[loud] 0.00
+  t= 2.0s face=4  act H0.00 X1.45 F1.40 S0.00  wX 0.46  wF 0.53  h[loud] 0.00
+  t= 3.0s face=4  act H0.00 X0.32 F0.31 S0.00  wX 0.46  wF 0.53  h[loud] 0.00
+  t= 4.0s face=4  act H0.00 X1.47 F2.03 S0.00  wX 0.52  wF 0.63  h[loud] 0.00
+  t= 5.0s face=3  act H0.00 X0.32 F0.44 S0.00  wX 0.52  wF 0.63  h[loud] 0.00
+  t= 6.0s face=3  act H0.00 X2.03 F2.06 S0.00  wX 0.59  wF 0.74  h[loud] 0.00
+  t= 7.0s face=3  act H0.00 X0.44 F0.45 S0.00  wX 0.59  wF 0.74  h[loud] 0.00
+  t= 8.0s face=3  act H0.00 X0.10 F0.10 S0.00  wX 0.59  wF 0.74  h[loud] 0.00
