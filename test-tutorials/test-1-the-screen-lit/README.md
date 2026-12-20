@@ -46,9 +46,30 @@ its own. `pins.h` next to it is the pin table the sketch reads.
 ## The photos
 
 `photos/photo-1-error.jpg` — the failed build: `DHT.h: No such file or
-  directory`, on ESP32 Dev Module / COM3. In the repo now.
-`photos/photo-2-blink.jpg` — the screen after the libraries were installed.
-  Still owed.
+  directory`, on ESP32 Dev Module / COM3.
+`photos/photo-2-blink.jpg` — the panel after the libraries were installed. What
+  it says, read off the frame:
+
+```
+Loki
+v0.7-a bench check
+SDA 21 / SCL 22
+T 29.2 C H 56 %
+```
 
 Photos are the test's receipts, not decoration: they are the only thing here
-that a machine cannot be talked into.
+that a machine cannot be talked into. Photo 2 is a receipt of *these bytes* and
+not just of a screen, because line 40 of `loki_bench_check.ino` is the literal
+
+```c
+  oled.println("v0.7-a bench check");
+```
+
+and the panel says `v0.7-a`. A different sketch would have to have been typed
+to say that.
+
+One thing photo 2 cannot prove: the `SDA 21 / SCL 22` line on screen is a
+hardcoded string too (line 41), not a read of the pin table. It agrees with
+`pins.h` today because someone typed the same numbers in both places. Move a
+wire and re-upload, and that line will still say 21/22 while the panel stays
+black. Keep that in mind before trusting a panel line as a pin check.

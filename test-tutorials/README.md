@@ -15,4 +15,4 @@ Three words, kept apart on purpose:
 
 | test | date | what we tried | what it taught | result |
 |---|---|---|---|---|
-| [1 — the screen lit](test-1-the-screen-lit/) | 2026-12-20/21 | first upload of the bench check on Xenia's WROOM | install the libraries named in the sketch's comment block before the first upload; the four wire rows are real | screen up at 0x3C, DHT reading 29.2 C / 56 % |
+| [1 — the screen lit](test-1-the-screen-lit/) | 2026-12-20/21 | first upload of the bench check on Xenia's WROOM | install the libraries named in the sketch's comment block before the first upload; the four wire rows are real | screen up at 0x3C, DHT reading 29.2 C / 56 %; both photos in |

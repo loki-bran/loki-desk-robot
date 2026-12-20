@@ -63,6 +63,12 @@ is the first line inside each one.
 - The **pin table has now been on the board**: v0.7's four measured rows were
   read off the panel on 2026-12-21. Touch and mic are still inherited from
   v0.3's sketch and say so in `pins.h`.
+- Test 1 is closed on its own terms: both photos are in, and the panel in
+  photo 2 says `v0.7-a bench check`, which is the literal on line 40 of the
+  sketch that ran. That makes the photo a receipt of the bytes, not of a
+  similar screen. The same photo also shows why a panel line is not a pin
+  check: `SDA 21 / SCL 22` is hardcoded on line 41, next to the hardcoded
+  version string, and does not read `pins.h`.
 - The full face sketch has still not been flashed, including v0.8. What ran was
   the board check, which proves the wires the face depends on and nothing about
   the face. v0.8 is compile-proven and pin-proven, not run-proven.
