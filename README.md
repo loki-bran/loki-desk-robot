@@ -29,10 +29,11 @@ remembered.
 
 | board | version | date | what changed | folder |
 |---|---|---|---|---|
-| ESP32 dev kit (WROOM) | v0.1 | 2026-12-17 | delivered by Xenia as sent: OLED face, two buttons, two weights in NVS. No sensors | [esp32-devkit/v0.1](esp32-devkit/v0.1) |
-| ESP32 dev kit (WROOM) | v0.3 | 2026-12-17 | delivered by Xenia as sent: eight spiking neurons, STDP on near>joy / near>fear, timestamped log, WiFi `/log` and `/day` | [esp32-devkit/v0.3](esp32-devkit/v0.3) |
+| ESP32 dev kit (WROOM) | v0.7 | 2026-12-21 | the pin table, measured on the board: panel answers at 0x3C on SDA 21 / SCL 22, DHT on GPIO16 reads 29.2 C / 56 %. Board check only; the face stays in v0.6 | [esp32-devkit/v0.7](esp32-devkit/v0.7) |
 | ESP32 dev kit (WROOM) | v0.6 | 2026-12-17 | every pin moved into `pins.h` (dev-kit column from v0.3; S3 column refuses to build); touch 4 to 13 and mic 34 to 36; per-channel habituation; clingy peaks at 25 s then lets go | [esp32-devkit/v0.6](esp32-devkit/v0.6) |
 | ESP32 dev kit (WROOM) | v0.5 | 2026-12-17 | per-spike STDP gating; A_MINUS = A_PLUS; face = loudest neuron with a 3 s hold; one JSON line per event; boot counter + reset reason; weights in NVS | [esp32-devkit/v0.5](esp32-devkit/v0.5) |
+| ESP32 dev kit (WROOM) | v0.3 | 2026-12-17 | delivered by Xenia as sent: eight spiking neurons, STDP on near>joy / near>fear, timestamped log, WiFi `/log` and `/day` | [esp32-devkit/v0.3](esp32-devkit/v0.3) |
+| ESP32 dev kit (WROOM) | v0.1 | 2026-12-17 | delivered by Xenia as sent: OLED face, two buttons, two weights in NVS. No sensors | [esp32-devkit/v0.1](esp32-devkit/v0.1) |
 
 v0.1 and v0.3 are Xenia's files, committed with their original filenames and
 unchanged bytes. Each folder's README carries the size and sha256 they landed
@@ -43,11 +44,13 @@ is the first line inside each one.
 
 ## State, honestly
 
-- The harness is the proof. It has been built and run; its output is committed.
-- The sketch has **not** been flashed on hardware. Its pin block is assumed.
-- v0.6 is the pin table: one table, one column per board, filled from the
-  sketch that actually lights the OLED. That edit has to wait for the board in
-  hand.
+- The harness is the proof for the brain. It has been built and run; its output
+  is committed.
+- The **pin table has now been on the board**: v0.7's four measured rows were
+  read off the panel on 2026-12-21. Touch and mic are still inherited from
+  v0.3's sketch and say so in `pins.h`.
+- The full face sketch has still not been flashed. What ran was the board check,
+  which proves the wires the face depends on and nothing about the face.
 - Clingy still holds instead of fading in v0.5. v0.6 fixes it: the absence
   clock peaks at 25 s and leaks away, and the harness prints the face leaving
   clingy at 98 s instead of never.
