@@ -43,12 +43,27 @@ Two open notes from it, both honest:
 bytes as `esp32-devkit/v0.7/as_flashed/`; kept here too so the record stands on
 its own. `pins.h` next to it is the pin table the sketch reads.
 
-## The photos
+## The photos, and what to do when yours does not match
 
-`photos/photo-1-error.jpg` — the failed build: `DHT.h: No such file or
-  directory`, on ESP32 Dev Module / COM3.
-`photos/photo-2-blink.jpg` — the panel after the libraries were installed. What
-  it says, read off the frame:
+Use them in order: try the upload first, and open a photo only when you are
+stuck at that exact point. The captions are Xenia's, from the bench.
+
+**If the build stops**, it is photo 1. Her words:
+
+> "The code did not run because the DHT sensor library was not installed. If
+> you run into the same problem, install DHT sensor library by Adafruit."
+
+`photos/photo-1-error.jpg` is that failure on her machine: `DHT.h: No such
+file or directory`, target ESP32 Dev Module on COM3.
+
+**If it builds but the panel stays dark**, it is photo 2. Her words:
+
+> "Once you've uploaded your code, this is what it should look like. If it
+> does not: 1) try pressing the reset button. 2) unplug your board from your
+> PC and check the wires, then replug and re-upload."
+
+`photos/photo-2-blink.jpg` is the panel it should match. What it says, read
+off the frame:
 
 ```
 Loki
