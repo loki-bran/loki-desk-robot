@@ -19,6 +19,17 @@ build can be diffed against the committed output:
 
     $ diff <(./harness) example-run.txt
 
+## Trials before versions
+
+A run we did on the bench is a trial, not a version: nothing gets a number
+until it has been tried. `trials/` holds those records in the order they
+happened, each with the lesson at the top, then the code, then the photos.
+Version folders start only once something has run.
+
+| trial | date | what it taught |
+|---|---|---|
+| [1 — the screen lit](trials/trial-01-blink/) | 2026-12-20/21 | install the libraries the sketch names before the first upload; the panel is real at 0x3C on SDA 21 / SCL 22 |
+
 ## Versions
 
 Versioned per board. Each board gets a folder, each version gets a folder
