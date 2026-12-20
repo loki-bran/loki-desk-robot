@@ -45,8 +45,10 @@ its own. `pins.h` next to it is the pin table the sketch reads.
 
 ## The photos
 
-`photos/photo-1-error.*` — the failed upload.
-`photos/photo-2-blink.*` — the screen after the libraries were installed.
+`photos/photo-1-error.jpg` — the failed build: `DHT.h: No such file or
+  directory`, on ESP32 Dev Module / COM3. In the repo now.
+`photos/photo-2-blink.jpg` — the screen after the libraries were installed.
+  Still owed.
 
 Photos are the test's receipts, not decoration: they are the only thing here
 that a machine cannot be talked into.
