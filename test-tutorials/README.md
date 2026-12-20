@@ -13,9 +13,16 @@ Three words, kept apart on purpose:
 - **Trial** — a run of the *finished* end product, documented as a trial. We
   are not there yet; this folder is the road to it, not the trial.
 
+## When a test opens
+
+Xenia's rule, 2026-12-21: **a new test opens when we light up the board, not
+every edit.** One session at the bench with the board powered is one test, even
+if it holds a failed build, the fix, and three more uploads. Reconnecting
+everything and running the board again is the next test.
+
 ## Shape of one test
 
-Xenia's rule, 2026-12-21: "You add photo and explain what happened and what
+Her other rule, same day: "You add photo and explain what happened and what
 was done to fix the problem." So every test has the same parts, in this order:
 
 1. **The lesson** — one line at the top for whoever reads it next.
