@@ -85,6 +85,9 @@ Serial, 115200, one object per second:
   inside a live call stays put and goes red.
 - `check.sh` syntax check against stubs, no board.
 - `stubs/` includes `DHT.h`.
+- `PINS.md` the bench wiring sheet: every module, its hole, and its power
+  rail on one page, plus the pins to leave alone. Print it before
+  reassembly.
 - `VERSION` the number 0.10.
 
 ## Receipts, from this folder
@@ -106,7 +109,9 @@ RESULT: PASS
 
 - The sketch has never been flashed. No read in this folder came off a board.
 - Pin 35 has not been read yet. What is measured is that 34 does not read; 35 is
-  the nearest input-only neighbour, not a proven pin.
+  the nearest input-only neighbour, not a proven pin. Her 12-27 late bench run
+  then read 0 on 35 too, so the sheet in `PINS.md` marks it UNPROVEN and the
+  open question (pin path or the module's DO) is written at the bottom there.
 - PIR on 19 has never answered. OUT polarity (`HIGH` = motion) and the 5 V
   supply requirement are datasheet claims for this class of module.
 - IR polarity and the LDR's HIGH-means-dark assumption were confirmed on her
